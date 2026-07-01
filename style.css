@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+}
+
+video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.mascara-anim {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    background: rgba(0, 0, 0, 0.2);
+    z-index: -1;
+}
+
+.container-buttons {
+    display: flex;
+    margin: 30px 0;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    background: #79cb15;
+    color: #000000;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 150px;
+}
+
+button:hover {
+    transform: scale(110%);
+    transition: all 0.2s ease-in-out;
+}
+
+ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    justify-content: center;
+    gap: 30px;
+}
+
+li {
+    padding: 5px;
+    border: 2px solid #1eff78;
+    border-radius: 5px;
+}
+
+img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+li:hover {
+    transform: scale(110%) rotate(-3deg);
+    transition: all 0.2s ease-in-out;
+}
+
+p {
+    color: #ffffff;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.item-price {
+    font-weight: bold;
+    color: #1eff78;
+}
+
+@media (max-width: 750px) {
+
+    ul {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        width: 90%;
+        padding: 10px;
+        margin: 0 auto;
+    }
+}
